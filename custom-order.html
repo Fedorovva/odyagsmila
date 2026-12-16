@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Пошив одягу на замовлення від 20 одиниць: етапи співпраці, умови, форма заявки.">
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <title>Пошив на замовлення — Виробництво одягу</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Виробництво одягу — на головну">
+        <img src="img/logo.svg" alt="Логотип: вішалка" title="Логотип: вішалка">
+        <span class="logo-text"><strong>ВИРОБНИЦТВО ОДЯГУ</strong><small>ШВЕЙНА ФАБРИКА</small></span>
+      </a>
+      <button class="burger" type="button" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="site-nav" aria-label="Головне меню">
+        <ul class="nav-list"><li><a href="index.html">Головна</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="custom-order.html" class="active" aria-current="page">Пошив на замовлення</a></li><li><a href="about.html">Про виробництво</a></li><li><a href="portfolio.html">Портфоліо</a></li><li><a href="reviews.html">Відгуки</a></li><li><a href="contacts.html">Контакти</a></li></ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-title"><div class="container"><h1>Пошив на замовлення</h1><p>Від технічного завдання до готової партії</p></div></section>
+    <section class="section">
+      <div class="container two-col">
+        <article>
+          <h2>Шиємо за вашим завданням</h2>
+          <p><strong>Партії від 20 одиниць</strong> однієї моделі: одяг для вашого бренду, магазину, команди чи компанії. Ви надсилаєте ідею, а ми беремо на себе лекала, тканини, пошиття та контроль якості.</p>
+          <p><strong>Для розрахунку вартості</strong> нам потрібно:</p>
+          <ul class="values">
+            <li>фото, ескіз або технічне завдання (ТЗ);</li>
+            <li>кількість одиниць і розмірний ряд;</li>
+            <li>бажана тканина та колір;</li>
+            <li>бажані терміни виконання.</li>
+          </ul>
+        </article>
+        <img class="photo" style="height:300px" src="img/garments-on-hangers.jpg" alt="Готові вироби на плічках перед пакуванням" title="Готові вироби на плічках перед пакуванням" loading="lazy">
+      </div>
+    </section>
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <h2>Етапи співпраці</h2>
+        <ol class="steps">
+          <li class="step"><div class="step-num">1</div><h3>Технічне завдання</h3><p>Надсилаєте ТЗ, ескізи або фото-референси.</p></li>
+          <li class="step"><div class="step-num">2</div><h3>Розрахунок</h3><p>Готуємо вартість і терміни протягом одного дня.</p></li>
+          <li class="step"><div class="step-num">3</div><h3>Зразок</h3><p>Шиємо пробний виріб і погоджуємо його з вами.</p></li>
+          <li class="step"><div class="step-num">4</div><h3>Партія</h3><p>Запускаємо серійний пошив і відправляємо готову партію.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <h2>Умови</h2>
+        <div class="conditions">
+          <p><strong>від 20 од.</strong>мінімальна партія моделі</p>
+          <p><strong>3–5 днів</strong>термін пошиву</p>
+          <p><strong>14 днів</strong>обмін і повернення</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <h2>Подати заявку</h2>
+        <div class="two-col two-col-form">
+          <form class="form" action="api/order.php" method="post" data-demo novalidate>
+            <div class="form-row">
+              <div class="field"><label for="name">Ім’я</label><input id="name" name="name" type="text" required></div>
+              <div class="field"><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" required></div>
+            </div>
+            <div class="form-row">
+              <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email"></div>
+              <div class="field"><label for="qty">Кількість одиниць</label><input id="qty" name="quantity" type="number" min="20" placeholder="від 20"></div>
+            </div>
+            <div class="field"><label for="descr">Опис виробу</label><textarea id="descr" name="description"></textarea></div>
+            <div class="field"><label for="files">Прикріпити файли (ТЗ, ескізи)</label><input id="files" name="files" type="file" multiple></div>
+            <button class="btn" type="submit">Надіслати заявку</button>
+            <p class="form-msg" role="status"></p>
+          </form>
+          <img class="photo" style="height:420px" src="img/teal-shirt-model.jpg" alt="Чоловіча сорочка бірюзового кольору" loading="lazy" title="Чоловіча сорочка бірюзового кольору">
+        </div>
+      </div>
+    </section>
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <h2>Часті запитання</h2>
+        <div class="faq">
+          <details><summary>Яка мінімальна партія?</summary><p>Мінімальна кількість одиниць однієї моделі становить 20. Якщо потрібно менше, напишіть нам, і ми підкажемо варіанти.</p></details>
+          <details><summary>Скільки часу займає пошив?</summary><p>Партію шиємо 3–5 робочих днів після погодження зразка. Зразок виготовляємо окремо, зазвичай за 1–2 дні.</p></details>
+          <details><summary>Чи можна надати власні лекала або тканину?</summary><p>Так, ми працюємо і з вашими лекалами, і з вашою тканиною. Якщо їх немає, ми розробимо лекала та підберемо матеріал самі.</p></details>
+          <details><summary>Що робити, якщо партія не відповідає зразку?</summary><p>Зверніться до нас протягом 14 днів: ми переробимо або обміняємо вироби безкоштовно.</p></details>
+          <details><summary>Як оплачується замовлення?</summary><p>Умови оплати обговорюються окремо для кожного замовлення. Остаточну вартість ми повідомляємо після розрахунку.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <a href="contacts.html">Контакти</a> • <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a> • <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a> • <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+      <div>© 2026 Виробництво одягу</div>
+    </div>
+  </footer>
+</body>
+</html>

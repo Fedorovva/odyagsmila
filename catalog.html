@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог одягу власного виробництва: сукні, костюми, сорочки, верхній одяг.">
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <title>Каталог — Виробництво одягу</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Виробництво одягу — на головну">
+        <img src="img/logo.svg" alt="Логотип: вішалка" title="Логотип: вішалка">
+        <span class="logo-text"><strong>ВИРОБНИЦТВО ОДЯГУ</strong><small>ШВЕЙНА ФАБРИКА</small></span>
+      </a>
+      <button class="burger" type="button" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="site-nav" aria-label="Головне меню">
+        <ul class="nav-list"><li><a href="index.html">Головна</a></li><li><a href="catalog.html" class="active" aria-current="page">Каталог</a></li><li><a href="custom-order.html">Пошив на замовлення</a></li><li><a href="about.html">Про виробництво</a></li><li><a href="portfolio.html">Портфоліо</a></li><li><a href="reviews.html">Відгуки</a></li><li><a href="contacts.html">Контакти</a></li></ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-title"><div class="container"><h1>Каталог</h1><p>Одяг власного виробництва</p></div></section>
+    <section class="section">
+      <div class="container catalog-layout">
+        <aside class="filters" aria-label="Фільтри">
+          <details class="filters-box" open>
+          <summary>Фільтри</summary>
+          <form id="filterForm" action="#" autocomplete="off">
+            <fieldset><legend>Категорія</legend><label><input type="checkbox" name="Категорія" value="Сукні"> Сукні</label><label><input type="checkbox" name="Категорія" value="Костюми"> Костюми</label><label><input type="checkbox" name="Категорія" value="Сорочки та блузи"> Сорочки та блузи</label><label><input type="checkbox" name="Категорія" value="Штани та шорти"> Штани та шорти</label><label><input type="checkbox" name="Категорія" value="Верхній одяг"> Верхній одяг</label></fieldset>
+            <fieldset><legend>Сезон</legend><label><input type="checkbox" name="Сезон" value="Літо"> Літо</label><label><input type="checkbox" name="Сезон" value="Демісезон"> Демісезон</label><label><input type="checkbox" name="Сезон" value="Зима"> Зима</label></fieldset>
+            <fieldset><legend>Розмір</legend><label><input type="checkbox" name="Розмір" value="S"> S</label><label><input type="checkbox" name="Розмір" value="M"> M</label><label><input type="checkbox" name="Розмір" value="L"> L</label><label><input type="checkbox" name="Розмір" value="XL"> XL</label><label><input type="checkbox" name="Розмір" value="XXL"> XXL</label></fieldset>
+            <fieldset><legend>Ціна, грн</legend><div class="price-row"><input type="number" id="priceFrom" min="0" placeholder="від" aria-label="Ціна від"><input type="number" id="priceTo" min="0" placeholder="до" aria-label="Ціна до"></div></fieldset>
+            <button class="btn" type="submit" style="width:100%">Застосувати</button>
+            <button class="btn btn-outline reset-btn" type="reset">Скинути</button>
+          </form>
+          </details>
+          <div class="side-note">
+            <h3>Потрібен власний дизайн?</h3>
+            <p><strong>Пошиємо за вашим ТЗ</strong> від 20 одиниць.</p>
+            <a class="btn" href="custom-order.html">Замовити пошив</a>
+          </div>
+        </aside>
+        <div>
+          <p class="intro"><strong>Одяг власного виробництва.</strong> Ціна вказана «від» і залежить від тканини та тиражу. Розмір і колір можна змінити під ваше замовлення.</p>
+          <div class="catalog-top">
+            <p id="count" style="margin:0;color:#666"></p>
+            <select id="sort" aria-label="Сортування" style="width:auto"><option value="new">Сортування: за новизною</option><option value="asc">Ціна: від низької</option><option value="desc">Ціна: від високої</option></select>
+          </div>
+          <div class="grid grid-3" id="products"></div>
+          <ul class="pagination" id="pagination" aria-label="Сторінки каталогу"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <a href="contacts.html">Контакти</a> • <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a> • <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a> • <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+      <div>© 2026 Виробництво одягу</div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Портфоліо швейної фабрики: приклади виконаних колекцій.">
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <title>Портфоліо — Виробництво одягу</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Виробництво одягу — на головну">
+        <img src="img/logo.svg" alt="Логотип: вішалка" title="Логотип: вішалка">
+        <span class="logo-text"><strong>ВИРОБНИЦТВО ОДЯГУ</strong><small>ШВЕЙНА ФАБРИКА</small></span>
+      </a>
+      <button class="burger" type="button" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="site-nav" aria-label="Головне меню">
+        <ul class="nav-list"><li><a href="index.html">Головна</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="custom-order.html">Пошив на замовлення</a></li><li><a href="about.html">Про виробництво</a></li><li><a href="portfolio.html" class="active" aria-current="page">Портфоліо</a></li><li><a href="reviews.html">Відгуки</a></li><li><a href="contacts.html">Контакти</a></li></ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-title"><div class="container"><h1>Портфоліо</h1><p>Приклади виконаних робіт</p></div></section>
+    <section class="section">
+      <div class="container">
+        <ul class="tabs"><li><a class="active" href="#" data-filter="all">Усе</a></li><li><a href="#" data-filter="woman">Жіночий одяг</a></li><li><a href="#" data-filter="man">Чоловічий одяг</a></li><li><a href="#" data-filter="sport">Спортивний одяг</a></li></ul>
+        <div class="grid grid-3" id="works">
+          <figure class="card" data-cat="woman" style="margin:0">
+            <img class="photo ph-wide" src="img/linen-summer-set.jpg" alt="Літня лляна колекція" loading="lazy" title="Літня лляна колекція">
+            <figcaption><h3>Літня лляна колекція</h3><p>Комплекти з натурального льону: вільні сорочки та шорти в пастельних кольорах для бренду літнього одягу.</p><p class="meta">Партія 300 од. • ТМ «Лляна лінія»</p></figcaption>
+          </figure>
+          <figure class="card" data-cat="woman" style="margin:0">
+            <img class="photo ph-wide" src="img/floral-maxi-dress.jpg" alt="Сукні «Весна»" loading="lazy" title="Сукні «Весна»">
+            <figcaption><h3>Сукні «Весна»</h3><p>Колекція жіночих суконь із віскози та бавовни з авторським принтом, пошита за ескізами замовника.</p><p class="meta">Партія 150 од. • бутік «Орхідея»</p></figcaption>
+          </figure>
+          <figure class="card" data-cat="man" style="margin:0">
+            <img class="photo ph-wide" src="img/green-wool-suit.jpg" alt="Класичні костюми з вовни" loading="lazy" title="Класичні костюми з вовни">
+            <figcaption><h3>Класичні костюми з вовни</h3><p>Чоловічі костюми для ділового гардероба: індивідуальні лекала, підкладка, ручна обробка петель.</p><p class="meta">Партія 80 од. • ТОВ «Діловий стиль»</p></figcaption>
+          </figure>
+          <figure class="card" data-cat="man" style="margin:0">
+            <img class="photo ph-wide" src="img/mens-printed-shirt.jpg" alt="Сорочки з принтом" loading="lazy" title="Сорочки з принтом">
+            <figcaption><h3>Сорочки з принтом</h3><p>Чоловічі сорочки з довгим рукавом із бавовняної тканини з візерунком, розмірний ряд S–XXL.</p><p class="meta">Партія 200 од. • магазин «Етно»</p></figcaption>
+          </figure>
+          <figure class="card" data-cat="sport" style="margin:0">
+            <img class="photo ph-wide" src="img/oversize-white-tshirt.jpg" alt="Базові футболки оверсайз" loading="lazy" title="Базові футболки оверсайз">
+            <figcaption><h3>Базові футболки оверсайз</h3><p>Щільний трикотаж, вільний крій і вишивка логотипу на грудях для мерчу спортивного клубу.</p><p class="meta">Партія 500 од. • клуб «Центр»</p></figcaption>
+          </figure>
+          <figure class="card" data-cat="sport" style="margin:0">
+            <img class="photo ph-wide" src="img/teal-sport-top.jpg" alt="Топи для тренувань" loading="lazy" title="Топи для тренувань">
+            <figcaption><h3>Топи для тренувань</h3><p>Еластичні топи з дихаючого трикотажу з підвищеною посадкою горловини, шиті плоским швом.</p><p class="meta">Партія 400 од. • фітнес-студія «Ритм»</p></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <a href="contacts.html">Контакти</a> • <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a> • <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a> • <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+      <div>© 2026 Виробництво одягу</div>
+    </div>
+  </footer>
+</body>
+</html>

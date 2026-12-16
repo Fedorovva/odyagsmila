@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Контакти швейної фабрики: адреса, телефон, форма зворотного зв’язку.">
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <title>Контакти — Виробництво одягу</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Виробництво одягу — на головну">
+        <img src="img/logo.svg" alt="Логотип: вішалка" title="Логотип: вішалка">
+        <span class="logo-text"><strong>ВИРОБНИЦТВО ОДЯГУ</strong><small>ШВЕЙНА ФАБРИКА</small></span>
+      </a>
+      <button class="burger" type="button" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="site-nav" aria-label="Головне меню">
+        <ul class="nav-list"><li><a href="index.html">Головна</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="custom-order.html">Пошив на замовлення</a></li><li><a href="about.html">Про виробництво</a></li><li><a href="portfolio.html">Портфоліо</a></li><li><a href="reviews.html">Відгуки</a></li><li><a href="contacts.html" class="active" aria-current="page">Контакти</a></li></ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-title"><div class="container"><h1>Контакти</h1><p>Зв’яжіться з нами зручним способом</p></div></section>
+    <section class="section">
+      <div class="container two-col">
+        <div>
+          <h2>Наші контакти</h2>
+        <p><strong>Телефонуйте або пишіть:</strong> ми відповідаємо на звернення протягом робочого дня. Фабрика розташована в Смілі, тому ви можете приїхати до нас для обговорення замовлення.</p>
+          <ul class="contact-list">
+            <li><span>Адреса</span><b>м. Сміла, вул. Незалежності, 25</b></li>
+            <li><span>Телефон</span><b><a href="tel:+380671234567" style="text-decoration:none">+380&nbsp;67&nbsp;123&nbsp;45&nbsp;67</a></b></li>
+            <li><span>E-mail</span><b><a href="mailto:info@odyag-smila.com.ua" style="text-decoration:none">info@odyag-smila.com.ua</a></b></li>
+            <li><span>Графік роботи</span><b>Пн–Пт 9:00–18:00, Сб 9:00–16:00</b></li>
+          </ul>
+          <h3>Соцмережі</h3>
+          <ul class="socials"><li><a class="btn btn-outline" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li><li><a class="btn btn-outline" href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li><li><a class="btn btn-outline" href="https://t.me/" target="_blank" rel="noopener">Telegram</a></li></ul>
+        </div>
+        <div>
+          <h2>Зворотний зв’язок</h2>
+          <form class="form" action="api/message.php" method="post" data-demo novalidate>
+            <div class="form-row">
+              <div class="field"><label for="c-name">Ім’я</label><input id="c-name" name="name" type="text" required></div>
+              <div class="field"><label for="c-email">Електронна пошта</label><input id="c-email" name="email" type="email" placeholder="name@example.com" required></div>
+            </div>
+            <div class="field"><label for="c-phone">Телефон (для зворотного дзвінка)</label><input id="c-phone" name="phone" type="tel" placeholder="+380"></div>
+            <div class="field"><label for="c-msg">Повідомлення</label><textarea id="c-msg" name="message" required></textarea></div>
+            <div class="btn-row"><button class="btn" type="submit">Надіслати</button><button class="btn" type="button" id="callBtn">Замовити дзвінок</button></div>
+            <p class="form-msg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section class="section" style="padding-top:0">
+      <div class="container"><iframe class="map" src="https://maps.google.com/maps?q=%D0%A1%D0%BC%D1%96%D0%BB%D0%B0%2C%20%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F%20%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D1%96&output=embed" title="Карта проїзду" loading="lazy"></iframe></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <a href="contacts.html">Контакти</a> • <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a> • <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a> • <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+      <div>© 2026 Виробництво одягу</div>
+    </div>
+  </footer>
+</body>
+</html>

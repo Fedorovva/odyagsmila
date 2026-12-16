@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Швейна фабрика повного циклу: розкрій, пошиття, контроль якості.">
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <title>Про виробництво — Виробництво одягу</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Виробництво одягу — на головну">
+        <img src="img/logo.svg" alt="Логотип: вішалка" title="Логотип: вішалка">
+        <span class="logo-text"><strong>ВИРОБНИЦТВО ОДЯГУ</strong><small>ШВЕЙНА ФАБРИКА</small></span>
+      </a>
+      <button class="burger" type="button" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="site-nav" aria-label="Головне меню">
+        <ul class="nav-list"><li><a href="index.html">Головна</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="custom-order.html">Пошив на замовлення</a></li><li><a href="about.html" class="active" aria-current="page">Про виробництво</a></li><li><a href="portfolio.html">Портфоліо</a></li><li><a href="reviews.html">Відгуки</a></li><li><a href="contacts.html">Контакти</a></li></ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-title"><div class="container"><h1>Про виробництво</h1><p>Власна швейна фабрика повного циклу</p></div></section>
+    <section class="section">
+      <div class="container two-col">
+        <img class="photo" style="height:420px" src="img/red-evening-dress.jpg" alt="Червона вечірня сукня з пишною спідницею" loading="lazy" title="Червона вечірня сукня з пишною спідницею">
+        <article>
+          <h2>Наше виробництво</h2>
+          <p><strong>Швейна фабрика повного циклу</strong> у місті Сміла: розробка лекал, розкрій, пошиття, контроль якості та пакування. Ми шиємо одяг для брендів, магазинів і команд та випускаємо власні колекції.</p>
+          <p><strong>Матеріали:</strong> працюємо з трикотажем, бавовною, льоном, віскозою та вовняними тканинами. Партії починаються від 20 одиниць однієї моделі.</p>
+          <div id="moreInfo" hidden>
+            <p>Виробництво розташоване в одному приміщенні: тут працюють розкрійний і швейний цехи, а також ділянка контролю якості. Це дозволяє стежити за кожним етапом і швидко вносити зміни в замовлення.</p>
+            <p>Перед запуском партії ми шиємо зразок і погоджуємо його із замовником. Готові вироби перевіряє окремий контролер, після чого їх пакують і відправляють.</p>
+          </div>
+          <p><button class="btn btn-outline" type="button" id="showMore" aria-expanded="false">Показати подробиці</button></p>
+          <a class="btn" href="custom-order.html">Замовити пошив</a>
+        </article>
+      </div>
+    </section>
+    <section class="section" style="padding-top:0">
+      <div class="container facts">
+        <p class="fact"><strong>20 од.</strong>мінімальна партія</p>
+        <p class="fact"><strong>3–5 днів</strong>термін пошиву</p>
+        <p class="fact"><strong>100%</strong>контроль якості</p>
+        <p class="fact"><strong>14 днів</strong>обмін і повернення</p>
+      </div>
+    </section>
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <h2>Наші вироби</h2>
+        <div class="grid grid-3">
+          <figure>
+            <img class="photo ph-wide" src="img/garments-on-hangers.jpg" alt="Готові вироби на плічках перед пакуванням" loading="lazy" title="Готові вироби на плічках перед пакуванням">
+            <figcaption>Готові вироби перед пакуванням</figcaption>
+          </figure>
+          <figure>
+            <img class="photo ph-wide" src="img/floral-print-blouse.jpg" alt="Блуза з квітковим принтом власного виробництва" loading="lazy" title="Блуза з квітковим принтом власного виробництва">
+            <figcaption>Блуза з принтом власного виробництва</figcaption>
+          </figure>
+          <figure>
+            <img class="photo ph-wide" src="img/black-turtleneck-flat.jpg" alt="Чорна водолазка з трикотажу" loading="lazy" title="Чорна водолазка з трикотажу">
+            <figcaption>Чорна водолазка з трикотажу</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section class="section" style="padding-top:0">
+      <div class="container two-col">
+        <article>
+          <h2>Наші цінності</h2>
+          <ul class="values">
+            <li><strong>Якість.</strong> Перевіряємо виріб на кожному етапі, від розкрою до пакування.</li>
+            <li><strong>Прозорість.</strong> Називаємо ціну й терміни до початку роботи та не змінюємо їх без погодження.</li>
+            <li><strong>Відповідальність.</strong> Якщо партія не відповідає зразку, ми переробляємо її безкоштовно.</li>
+            <li><strong>Зручність.</strong> Приймаємо заявки онлайн і відповідаємо в робочий день.</li>
+          </ul>
+        </article>
+        <article>
+          <h2>Команда та обладнання</h2>
+          <ul class="values">
+            <li><strong>Конструктор-технолог.</strong> Розробляє лекала й готує зразок.</li>
+            <li><strong>Закрійники.</strong> Розкроюють тканину на розкрійних столах.</li>
+            <li><strong>Швачки.</strong> Працюють на промислових швейних машинах та оверлоках.</li>
+            <li><strong>Контролер якості.</strong> Перевіряє шви, розміри та вигляд виробів.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <a href="contacts.html">Контакти</a> • <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a> • <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a> • <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+      <div>© 2026 Виробництво одягу</div>
+    </div>
+  </footer>
+</body>
+</html>
